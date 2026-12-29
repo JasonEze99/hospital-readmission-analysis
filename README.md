@@ -8,7 +8,13 @@ How does the 30-day readmission rate vary with prior inpatient visits, and which
 
 [Read the one-page findings and recommendations](Hospital_Readmission_Findings.pdf)
 
-<!-- Add the Tableau Public dashboard link here after publishing. -->
+## Interactive Tableau Dashboard
+
+[View Interactive Dashboard](https://public.tableau.com/app/profile/jason.ezeokobe6323/viz/HospitalReadmissionAnalysis_17985090849970/HospitalReadmissionAnalysis)
+
+Explore 30-day hospital readmission patterns using
+interactive filters for age, gender, and previous
+inpatient visits.
 
 ## Results by prior inpatient visits
 
