@@ -15,7 +15,8 @@ How does the 30-day readmission rate vary with prior inpatient visits, and which
 Explore 30-day hospital readmission patterns using
 interactive filters for age, gender, and previous
 inpatient visits.
-![Hospital Readmission Analysis Dashboard](dashboard.png)
+<img width="1097" height="754" alt="dashboard" src="https://github.com/user-attachments/assets/0efb91fc-acd3-48ec-a9e7-69d8b011a2a4" />
+
 
 ## Results by prior inpatient visits
 
